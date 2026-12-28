@@ -64,3 +64,7 @@ sh test/ui/run.sh             # Linux, as root, with gcc, a JDK and Maven
 ## License
 
 MIT
+
+## Credits
+
+Built with Claude (Anthropic).
